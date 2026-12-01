@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.sqlite3
+.env
+versao9_original/
